@@ -1,0 +1,61 @@
+body{
+  font-family: "Roboto", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: #F3F6FA;
+}
+
+section{
+  background-color: #FFFFFF;
+}
+
+h1{
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 2px;
+
+}
+
+h2{
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+p{
+  font-size: 18px;
+  color: #263238;
+}
+
+a{
+  text-decoration: none;
+}
+
+.card{
+  background-color: white;
+}
+
+#main-title{
+  text-transform: uppercase;
+}
+
+nav a{
+
+  text-decoration: none;
+}
+
+nav{
+  text-transform: uppercase;
+}
+
+footer{
+  text-align: center;
+}
+
+.hero{
+  background-image: url(../images/visax-XCT2NiGZwbw-unsplash.jpg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 3rem;
+}
