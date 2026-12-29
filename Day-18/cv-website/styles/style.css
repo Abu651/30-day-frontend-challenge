@@ -1,0 +1,114 @@
+
+:root{
+  --primary: #262626;
+  --accent: #f3f3f3;
+  --text: #262626;
+  --bg: #f3f6fa;
+}
+
+
+*{
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "Roboto", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: var(--bg);
+}
+
+section{
+  background-color: #FFFFFF;
+}
+
+h1{
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 2px;
+
+}
+
+h2{
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+p{
+  font-size: 18px;
+  color: var(--text);
+}
+
+a{
+  text-decoration: none;
+}
+
+.card{
+  background-color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#main-title{
+  text-transform: uppercase;
+}
+
+nav a{
+
+  text-decoration: none;
+}
+
+nav{
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--primary);
+  text-transform: uppercase;
+
+}
+
+footer{
+  text-align: center;
+}
+
+.hero{
+  background-image: url(../images/visax-XCT2NiGZwbw-unsplash.jpg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 3rem;
+}
+
+.back-to-top{
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #172240;
+  color: white;
+  padding: 12px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.back-to-top:hover{
+  background-color: var(--accent);
+  color: black;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.back-to-top:focus-visible{
+  outline: 3px solid blue;
+  outline-offset: 2px;
+}
+
+.back-to-top:active{
+  background-color: orange;
+  color: black;
+}
