@@ -64,8 +64,8 @@ nav ul li a{
 }
 
 nav ul li a:hover{
-  color: var(--button);
-  border-bottom: 1px solid #0300A1;
+  color: #4441f5;
+  border-bottom: 1px solid #4441f5;
 }
 
 .text-logo-image{
